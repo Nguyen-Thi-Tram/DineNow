@@ -1,0 +1,77 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+body{
+    height: 100vh;
+    background-image: linear-gradient(120deg, #89f7fe 0%, #66a6ff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 60%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 50px;
+    .left{
+        background-color: #ffffff;
+        padding: 100px 50px;
+        h1{
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: bolder;
+        }
+        .social{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            i{
+                width: 30px;
+                height: 30px;
+                border: 1px solid #333;
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                padding: 10px;
+            }
+        }
+        p{
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        input{
+            width: 100%;
+            padding: 15px;
+            border-radius: 50px;
+            margin-bottom: 10px;
+            background-color: #f0f0f0;
+            color: #848484;
+            font-weight: bold;
+            border: none;
+        }
+        .forget-pass{
+            color: #66a6ff;
+            font-weight: bold;
+            margin: 10px auto;
+        }
+        .btn-login{
+            display: flex;
+            justify-content: center;
+            padding: 10px 20px;
+        }
+    }
+    .right{
+        background-image: linear-gradient(to top, #ff0844 0%, #ffb199 100%);
+    }
+}
