@@ -16,15 +16,15 @@
   <body>
     <div class="container">
       <div class="left">
-        <h1><i class="fa-solid fa-arrow-right-to-bracket"></i>Đăng nhập</h1>
+        <h1><i class="fa-solid fa-arrow-right-to-bracket"></i> Đăng nhập</h1>
         <div class="social">
           <i class="fa-brands fa-facebook-f"></i>
           <i class="fa-brands fa-google"></i>
           <i class="fa-brands fa-linkedin-in"></i>
         </div>
         <p>hoặc sử dụng tài khoản của bạn</p>
-        <input type="text" placeholder="Email" />
-        <input type="password" placeholder="Mật khẩu" />
+        <input id="email" type="text" placeholder="Email" />
+        <input id="password" type="password" placeholder="Mật khẩu" />
         <p class="forget-pass">Quên mật khẩu?</p>
         <button class="btn-login">ĐĂNG NHẬP</button>
       </div>
@@ -34,8 +34,10 @@
           Nhập thông tin cá nhân của bạn và bắt đầu hành <br />
           trình với chúng tôi.
         </p>
-        <button>ĐĂNG KÝ</button>
+        <a href="signin.html"><button class="btn-sign">ĐĂNG KÝ</button></a>
       </div>
     </div>
+    <script src="../js/api.js"></script>
+    <script src="../js/login.js"></script>
   </body>
 </html>

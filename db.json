@@ -1,0 +1,424 @@
+{
+  "tables": [
+    {
+      "id": 1,
+      "customerName": "bfghtrhrt",
+      "quantity": "3",
+      "status": false
+    },
+    {
+      "id": 2,
+      "customerName": "",
+      "quantity": "",
+      "status": true
+    },
+    {
+      "id": 3,
+      "customerName": "asdf",
+      "quantity": "2",
+      "status": false
+    },
+    {
+      "id": 4,
+      "customerName": "",
+      "quantity": "",
+      "status": true
+    },
+    {
+      "id": 5,
+      "customerName": "Le Van C",
+      "quantity": 6,
+      "status": true
+    },
+    {
+      "id": 6,
+      "customerName": "",
+      "quantity": "",
+      "status": true
+    },
+    {
+      "id": 7,
+      "customerName": "Pham Thi D",
+      "quantity": 3,
+      "status": true
+    },
+    {
+      "id": 8,
+      "customerName": "",
+      "quantity": "",
+      "status": true
+    },
+    {
+      "id": 9,
+      "customerName": "Hoang Van E",
+      "quantity": 5,
+      "status": true
+    },
+    {
+      "id": 10,
+      "customerName": "",
+      "quantity": "",
+      "status": true
+    },
+    {
+      "id": 11,
+      "customerName": "Vo Thi F",
+      "quantity": 2,
+      "status": true
+    },
+    {
+      "id": 12,
+      "customerName": "",
+      "quantity": "",
+      "status": true
+    }
+  ],
+  "foods": [
+    {
+      "id": 1,
+      "name": "Hamburger 4",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286319/jgzmgwye8me0v17eyx6q.jpg",
+      "price": "50"
+    },
+    {
+      "name": "Pho",
+      "price": "30",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286342/wqfolf5eiirv2yol2oam.jpg",
+      "id": 2
+    },
+    {
+      "name": "Chicken",
+      "price": "40",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286258/ax9vi7ffvjqmvzkwa75b.jpg",
+      "id": 3
+    },
+    {
+      "name": "Sushi",
+      "price": "10",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286369/tagdtawqcpcjfyl95jva.jpg",
+      "id": 4
+    },
+    {
+      "name": "Bun dau",
+      "price": "12",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286500/sig7z2iarcmydzorcxn1.jpg",
+      "id": 5
+    },
+    {
+      "name": "Banh xeo",
+      "price": "5",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286522/ay7uzgwxlf8xsh6lz6on.jpg",
+      "id": 6
+    },
+    {
+      "name": "Banh chuoi nuong",
+      "price": "3",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286578/uey6xyqvavcrn0lb7bdo.jpg",
+      "id": 7
+    },
+    {
+      "name": "Banh can",
+      "price": "10",
+      "image": "https://res.cloudinary.com/dkir8hy1q/image/upload/v1782286614/hrdrutr36xawmzyhhst7.jpg",
+      "id": 8
+    }
+  ],
+  "orders": [
+    {
+      "id": "3",
+      "bill": [
+        {
+          "idFood": "3",
+          "quantity": 2
+        },
+        {
+          "idFood": "4",
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "id": "1",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 3
+        },
+        {
+          "idFood": "3",
+          "quantity": 2
+        }
+      ]
+    }
+  ],
+  "payBills": [
+    {
+      "idTable": "1",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 3
+        },
+        {
+          "idFood": "2",
+          "quantity": 4
+        },
+        {
+          "idFood": "3",
+          "quantity": 1
+        }
+      ],
+      "total": 310,
+      "created_at": "27/6/2026 15/1/51",
+      "id": 1
+    },
+    {
+      "idTable": "3",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 1
+        },
+        {
+          "idFood": "4",
+          "quantity": 1
+        },
+        {
+          "idFood": "8",
+          "quantity": 5
+        }
+      ],
+      "total": 110,
+      "created_at": "27/6/2026 16:8:53",
+      "id": 2
+    },
+    {
+      "idTable": "4",
+      "bill": [
+        {
+          "idFood": "2",
+          "quantity": 7
+        },
+        {
+          "idFood": "3",
+          "quantity": 3
+        },
+        {
+          "idFood": "5",
+          "quantity": 1
+        },
+        {
+          "idFood": "6",
+          "quantity": 1
+        },
+        {
+          "idFood": "1",
+          "quantity": 4
+        },
+        {
+          "idFood": "4",
+          "quantity": 4
+        },
+        {
+          "idFood": "7",
+          "quantity": 2
+        }
+      ],
+      "total": 593,
+      "created_at": "29/6/2026 14:4:1",
+      "id": 3
+    },
+    {
+      "idTable": "6",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 1
+        },
+        {
+          "idFood": "2",
+          "quantity": 1
+        },
+        {
+          "idFood": "5",
+          "quantity": 1
+        },
+        {
+          "idFood": "6",
+          "quantity": 1
+        }
+      ],
+      "total": 97,
+      "created_at": "29/6/2026 14:4:22",
+      "id": 4
+    },
+    {
+      "idTable": "8",
+      "bill": [
+        {
+          "idFood": "2",
+          "quantity": 1
+        },
+        {
+          "idFood": "4",
+          "quantity": 2
+        },
+        {
+          "idFood": "7",
+          "quantity": 1
+        },
+        {
+          "idFood": "8",
+          "quantity": 1
+        }
+      ],
+      "total": 63,
+      "created_at": "29/6/2026 14:4:38",
+      "id": 5
+    },
+    {
+      "idTable": "10",
+      "bill": [
+        {
+          "idFood": "2",
+          "quantity": 1
+        },
+        {
+          "idFood": "7",
+          "quantity": 2
+        }
+      ],
+      "total": 36,
+      "created_at": "29/6/2026 14:4:53",
+      "id": 6
+    },
+    {
+      "idTable": "12",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 6
+        },
+        {
+          "idFood": "3",
+          "quantity": 4
+        },
+        {
+          "idFood": "4",
+          "quantity": 2
+        }
+      ],
+      "total": 480,
+      "created_at": "29/6/2026 14:5:9",
+      "id": 7
+    },
+    {
+      "idTable": "1",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 3
+        },
+        {
+          "idFood": "2",
+          "quantity": 2
+        },
+        {
+          "idFood": "3",
+          "quantity": 1
+        }
+      ],
+      "total": 250,
+      "created_at": "29/6/2026 14:6:13",
+      "id": 8
+    },
+    {
+      "idTable": "3",
+      "bill": [
+        {
+          "idFood": "4",
+          "quantity": 2
+        },
+        {
+          "idFood": "7",
+          "quantity": 2
+        },
+        {
+          "idFood": "8",
+          "quantity": 2
+        }
+      ],
+      "total": 46,
+      "created_at": "29/6/2026 14:6:16",
+      "id": 9
+    },
+    {
+      "idTable": "6",
+      "bill": [
+        {
+          "idFood": "1",
+          "quantity": 1
+        },
+        {
+          "idFood": "2",
+          "quantity": 1
+        },
+        {
+          "idFood": "3",
+          "quantity": 1
+        },
+        {
+          "idFood": "4",
+          "quantity": 1
+        },
+        {
+          "idFood": "5",
+          "quantity": 1
+        },
+        {
+          "idFood": "6",
+          "quantity": 1
+        },
+        {
+          "idFood": "7",
+          "quantity": 1
+        },
+        {
+          "idFood": "8",
+          "quantity": 1
+        }
+      ],
+      "total": 160,
+      "created_at": "29/6/2026 14:6:43",
+      "id": 10
+    },
+    {
+      "idTable": "1",
+      "bill": [
+        {
+          "idFood": "2",
+          "quantity": 3
+        },
+        {
+          "idFood": "1",
+          "quantity": 2
+        }
+      ],
+      "total": 190,
+      "created_at": "29/6/2026 14:12:43",
+      "id": 11
+    }
+  ],
+  "users": [
+    {
+      "name": "Trâm",
+      "email": "ac@gmail.com",
+      "password": "1234",
+      "address": "",
+      "birth": "",
+      "phone": "",
+      "image": "../image/user.avif",
+      "id": 1
+    }
+  ]
+}
